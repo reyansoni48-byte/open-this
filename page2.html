@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>For Aditi ❤️</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Georgia, serif;
+    background: linear-gradient(to bottom right, #ff9a9e, #fad0c4);
+    text-align: center;
+    color: white;
+    overflow: hidden;
+}
+
+.container {
+    max-width: 800px;
+    margin: auto;
+    padding: 50px 20px;
+}
+
+h1 {
+    font-size: 40px;
+}
+
+.message {
+    font-size: 20px;
+    line-height: 1.9;
+    background: rgba(255,255,255,0.15);
+    padding: 30px;
+    border-radius: 20px;
+    margin-top: 30px;
+}
+
+/* Buttons */
+button {
+    padding: 15px 30px;
+    font-size: 18px;
+    border: none;
+    border-radius: 30px;
+    margin: 15px;
+    cursor: pointer;
+}
+
+.yes {
+    background: #ff4b5c;
+    color: white;
+}
+
+.no {
+    background: white;
+    color: #ff4b5c;
+    position: absolute;
+}
+
+/* Floating hearts */
+.heart {
+    position: fixed;
+    bottom: -10px;
+    animation: float 6s linear infinite;
+}
+
+@keyframes float {
+    0% { transform: translateY(0); opacity: 1; }
+    100% { transform: translateY(-900px); opacity: 0; }
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Aditi ❤️</h1>
+    <h2>My Cutie Pie</h2>
+
+    <div class="message">
+        My dearest Aditi,<br><br>
+
+        From the day you came into my life, everything changed.  
+        My world became brighter, my days became happier, and my heart found a new reason to smile.<br><br>
+
+        Your smile is my favorite thing.  
+        Your presence is my happiness.  
+        With you, life feels beautiful and complete.<br><br>
+
+        You are my peace, my comfort, and my everything.  
+        I promise to stand with you in every situation,  
+        to make you smile when you are sad,  
+        and to love you more every day.<br><br>
+
+        I don’t want just moments with you…  
+        I want a lifetime with you.<br><br>
+
+        <b>Aditi, will you be mine forever?<br>
+        Yours always,<br>
+        Rishi ❤️</b>
+    </div>
+
+    <br>
+    <button class="yes" onclick="yesClicked()">Yes ❤️</button>
+    <button class="no" onmouseover="moveNo()">No</button>
+</div>
+
+<script>
+function yesClicked() {
+    alert("You just made me the happiest person! I love you Aditi ❤️");
+}
+
+function moveNo() {
+    var button = document.querySelector(".no");
+    var x = Math.random() * window.innerWidth;
+    var y = Math.random() * window.innerHeight;
+    button.style.left = x + "px";
+    button.style.top = y + "px";
+}
+
+// Floating hearts
+setInterval(function() {
+    var heart = document.createElement("div");
+    heart.className = "heart";
+    heart.innerHTML = "❤️";
+    heart.style.left = Math.random() * window.innerWidth + "px";
+    heart.style.fontSize = (Math.random() * 20 + 15) + "px";
+    document.body.appendChild(heart);
+
+    setTimeout(function() {
+        heart.remove();
+    }, 6000);
+}, 300);
+</script>
+
+</body>
+</html>
