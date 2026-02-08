@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>For Aditi ❤️</title>
+
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: "Georgia", serif;
+      background: linear-gradient(135deg, #3b1d0f, #8b4513);
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: #fff;
+      overflow: hidden;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.12);
+      backdrop-filter: blur(12px);
+      border-radius: 22px;
+      padding: 38px;
+      max-width: 450px;
+      text-align: center;
+      box-shadow: 0 25px 45px rgba(0, 0, 0, 0.45);
+      animation: fadeIn 2s ease;
+    }
+
+    h1 {
+      font-size: 30px;
+      margin-bottom: 6px;
+    }
+
+    h2 {
+      font-size: 17px;
+      font-weight: normal;
+      color: #ffd6a0;
+      margin-bottom: 22px;
+    }
+
+    p {
+      font-size: 15.5px;
+      line-height: 1.7;
+      text-align: left;
+    }
+
+    button {
+      margin-top: 24px;
+      padding: 12px 28px;
+      border: none;
+      border-radius: 30px;
+      background: #ffb347;
+      color: #3b1d0f;
+      font-size: 15px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      transform: scale(1.08);
+      background: #ffd194;
+    }
+
+    .choco {
+      position: absolute;
+      font-size: 26px;
+      animation: fall linear infinite;
+    }
+
+    @keyframes fall {
+      0% { transform: translateY(-10vh); opacity: 1; }
+      100% { transform: translateY(110vh); opacity: 0; }
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: scale(0.92); }
+      to { opacity: 1; transform: scale(1); }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="card">
+    <h1>Happy Chocolate Day 🍫</h1>
+    <h2>For you, Aditi ❤️</h2>
+
+    <p>
+      <b>Aditi,</b><br><br>
+      mai samajh raha hoon ki Propose Day pe  
+      tere doston ne tujhe bola hoga  
+      ki <i>“Reyan propose karega”</i>  
+      aur shayad tu bhi wahi soch rahi hogi…  
+      <br><br>
+      par mujhe laga,  
+      kyun na hum thoda alag karein 💫  
+      <br><br>
+      isliye propose hum <b>12:00 AM</b> pe celebrate kar rahe hain,  
+      bilkul naye tareeke se…  
+      <br><br>
+      hum shayad pehle couple hain  
+      jo Propose Day ko  
+      <b>Chocolate Day ke saath,  
+      ek nayi story ki tarah celebrate kar rahe hain</b> 🍫❤️  
+      <br><br>
+      kyunki hamari kahani bhi  
+      hamesha thodi alag hi rahi hai.
+    </p>
+
+    <button onclick="showMessage()">Tap this 🤍</button>
+  </div>
+
+  <script>
+    function showMessage() {
+      alert(
+        "Aditi ❤️\n\n" +
+        "Tu meri life ka\n" +
+        "sabse sweet part hai,\n" +
+        "bilkul chocolate ki tarah 🍫\n\n" +
+        "Happy Chocolate Day 💕\n\n" +
+        "— Reyan"
+      );
+    }
+
+    function createChocolate() {
+      const c = document.createElement("div");
+      c.className = "choco";
+      c.innerHTML = "🍫";
+      c.style.left = Math.random() * 100 + "vw";
+      c.style.animationDuration = Math.random() * 3 + 4 + "s";
+      document.body.appendChild(c);
+
+      setTimeout(() => c.remove(), 7000);
+    }
+
+    setInterval(createChocolate, 550);
+  </script>
+
+</body>
+</html>
